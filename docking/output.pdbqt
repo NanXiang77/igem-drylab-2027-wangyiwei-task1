@@ -1,0 +1,567 @@
+MODEL 1
+REMARK VINA RESULT:   -12.196      0.000      0.000
+REMARK INTER + INTRA:         -16.983
+REMARK INTER:                 -16.474
+REMARK INTRA:                  -0.509
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604     -18.459 -42.060  23.926  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604     -18.968 -41.976  25.208  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604     -18.169 -42.287  26.307  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -16.837 -42.692  26.109  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -16.321 -42.791  24.835  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604     -17.138 -42.470  23.725  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -14.900 -43.232  24.878  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -14.508 -43.442  26.329  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -15.769 -43.086  27.119  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -14.159 -43.378  23.882  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604     -19.272 -41.742  22.861  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604     -18.893 -40.832  21.909  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604     -20.286 -41.552  25.403  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604     -20.720 -41.286  26.707  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -13.949 -44.837  26.614  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -12.974 -44.854  27.811  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -13.658 -44.942  29.141  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -12.729 -45.075  30.319  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -11.696 -46.112  30.175  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -11.057 -46.011  28.860  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -12.049 -46.055  27.734  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -10.933 -46.488  31.362  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604      -9.678 -45.641  31.517  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604      -8.412 -46.170  31.205  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604      -7.258 -45.389  31.352  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604      -7.367 -44.072  31.807  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604      -8.633 -43.540  32.125  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604      -9.781 -44.316  31.976  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:   -11.706      3.989      9.015
+REMARK INTER + INTRA:         -16.321
+REMARK INTER:                 -15.512
+REMARK INTRA:                  -0.809
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604     -11.582 -42.481  33.318  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604     -12.949 -42.678  33.297  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604     -13.505 -43.697  32.525  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -12.667 -44.527  31.758  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -11.303 -44.334  31.762  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604     -10.748 -43.299  32.552  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -10.631 -45.331  30.884  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -11.695 -46.218  30.264  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -13.011 -45.692  30.840  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604      -9.396 -45.425  30.714  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604     -11.063 -41.469  34.094  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604      -9.915 -41.634  34.825  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604     -13.778 -41.864  34.077  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604     -15.027 -41.493  33.566  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -11.639 -46.261  28.737  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -12.653 -45.301  28.077  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -12.075 -43.962  27.734  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -13.009 -43.046  26.987  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -13.676 -43.658  25.828  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -14.216 -44.972  26.190  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -13.174 -45.880  26.774  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -14.380 -42.778  24.899  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604     -15.864 -42.682  25.229  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604     -16.296 -42.551  26.561  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604     -17.662 -42.467  26.861  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604     -18.601 -42.507  25.827  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604     -18.172 -42.642  24.491  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604     -16.813 -42.723  24.193  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:   -11.541      1.178      2.286
+REMARK INTER + INTRA:         -16.099
+REMARK INTER:                 -15.795
+REMARK INTRA:                  -0.303
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604     -18.780 -41.805  24.686  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604     -18.244 -42.124  23.453  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604     -17.009 -42.763  23.362  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -16.301 -43.083  24.535  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -16.819 -42.760  25.771  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604     -18.076 -42.114  25.853  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -15.899 -43.199  26.855  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -14.681 -43.843  26.218  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -14.953 -43.766  24.714  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -16.115 -43.073  28.080  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604     -20.004 -41.177  24.743  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604     -20.837 -41.313  25.822  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604     -18.960 -41.824  22.289  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604     -18.778 -40.570  21.694  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -13.358 -43.215  26.659  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -12.462 -44.203  27.437  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -11.456 -43.532  28.321  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -10.645 -44.469  29.177  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -11.434 -45.465  29.919  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -12.419 -46.091  29.033  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -13.297 -45.086  28.347  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -10.763 -46.227  30.968  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604      -9.511 -45.518  31.466  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604      -8.237 -46.079  31.257  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604      -7.087 -45.427  31.719  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604      -7.206 -44.205  32.387  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604      -8.480 -43.641  32.602  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604      -9.624 -44.290  32.140  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -9.664      3.448     10.421
+REMARK INTER + INTRA:         -13.563
+REMARK INTER:                 -14.285
+REMARK INTRA:                   0.722
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604      -8.743 -43.804  30.961  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604      -8.765 -45.173  31.145  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604      -9.599 -45.977  30.370  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -10.426 -45.389  29.396  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -10.422 -44.024  29.210  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604      -9.570 -43.216  30.000  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -11.370 -43.639  28.129  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -12.038 -44.898  27.608  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -11.417 -46.028  28.433  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -11.557 -42.475  27.714  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604      -7.906 -43.036  31.740  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604      -8.039 -42.978  33.103  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604      -7.925 -45.756  32.100  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604      -6.602 -46.042  31.745  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -13.566 -44.842  27.653  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -14.159 -43.912  26.573  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -14.458 -44.608  25.281  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -15.142 -43.751  24.248  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -16.310 -43.006  24.741  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -15.992 -42.351  26.013  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -15.473 -43.313  27.041  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -17.183 -42.371  23.758  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604     -18.502 -41.929  24.377  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604     -18.706 -42.012  25.767  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604     -19.922 -41.608  26.333  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604     -20.938 -41.113  25.510  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604     -20.739 -41.031  24.117  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604     -19.528 -41.432  23.555  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -9.642      4.038     10.434
+REMARK INTER + INTRA:         -13.533
+REMARK INTER:                 -12.672
+REMARK INTRA:                  -0.861
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604      -8.636 -42.961  33.459  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604      -7.502 -43.206  32.709  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604      -7.600 -43.468  31.343  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604      -8.865 -43.486  30.726  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -10.004 -43.255  31.465  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604      -9.893 -42.986  32.851  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -11.213 -43.321  30.599  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -10.771 -43.644  29.184  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604      -9.247 -43.745  29.275  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -12.386 -43.120  30.982  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604      -8.505 -42.702  34.805  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604      -9.424 -41.951  35.489  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604      -6.245 -43.167  33.321  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604      -5.622 -44.375  33.653  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -11.458 -44.877  28.596  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -12.257 -44.559  27.315  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -13.544 -45.317  27.206  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -14.398 -44.942  26.024  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -14.608 -43.496  25.849  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -13.335 -42.781  25.976  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -12.631 -43.088  27.265  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -15.631 -43.063  24.901  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604     -16.915 -42.650  25.608  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604     -16.987 -42.632  27.013  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604     -18.171 -42.255  27.660  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604     -19.287 -41.889  26.903  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604     -19.221 -41.909  25.495  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604     -18.041 -42.282  24.851  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -9.619      3.426     10.118
+REMARK INTER + INTRA:         -13.502
+REMARK INTER:                 -13.139
+REMARK INTRA:                  -0.363
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604      -9.803 -45.903  30.765  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604     -10.469 -44.898  31.440  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604     -11.631 -44.340  30.910  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -12.127 -44.801  29.677  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -11.466 -45.795  28.989  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604     -10.289 -46.358  29.537  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -12.178 -46.117  27.721  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -13.393 -45.214  27.612  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -13.353 -44.368  28.887  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -11.835 -47.000  26.905  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604      -8.660 -46.437  31.317  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604      -7.432 -45.855  31.140  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604      -9.985 -44.456  32.676  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604      -9.506 -43.144  32.779  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -13.440 -44.409  26.313  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -14.882 -44.147  25.828  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -15.595 -43.087  26.608  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -16.962 -42.731  26.085  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -17.019 -42.466  24.639  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -16.299 -43.510  23.905  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -14.887 -43.681  24.383  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -18.232 -41.858  24.101  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604     -19.457 -42.217  24.932  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604     -20.061 -41.261  25.770  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604     -21.186 -41.595  26.535  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604     -21.715 -42.886  26.460  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604     -21.112 -43.847  25.625  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604     -19.994 -43.514  24.862  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -9.527      3.715     10.182
+REMARK INTER + INTRA:         -13.377
+REMARK INTER:                 -13.856
+REMARK INTRA:                   0.478
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604      -8.813 -43.051  29.260  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604      -8.764 -42.208  28.166  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604      -9.880 -42.049  27.346  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -11.062 -42.756  27.632  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -11.120 -43.608  28.713  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604      -9.983 -43.760  29.542  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -12.466 -44.236  28.814  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -13.318 -43.729  27.665  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -12.400 -42.767  26.907  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -12.827 -45.027  29.712  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604      -7.695 -43.183  30.054  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604      -7.760 -43.731  31.308  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604      -7.594 -41.490  27.897  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604      -7.355 -41.065  26.585  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -13.917 -44.846  26.810  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -14.995 -44.333  25.832  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -15.499 -42.961  26.159  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -16.467 -42.390  25.157  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -16.031 -42.483  23.755  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -15.530 -43.831  23.471  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -14.446 -44.253  24.419  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -16.774 -41.722  22.755  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604     -18.258 -41.649  23.090  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604     -19.057 -40.606  22.586  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604     -20.421 -40.540  22.899  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604     -20.992 -41.521  23.713  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604     -20.195 -42.565  24.223  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604     -18.838 -42.632  23.909  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -9.425      3.532     11.087
+REMARK INTER + INTRA:         -13.240
+REMARK INTER:                 -12.930
+REMARK INTRA:                  -0.310
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604     -13.690 -45.084  29.536  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604     -12.777 -45.637  28.660  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604     -12.830 -45.335  27.300  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -13.823 -44.463  26.817  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -14.747 -43.913  27.680  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604     -14.682 -44.223  29.060  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -15.688 -43.026  26.944  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -15.314 -43.046  25.473  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -14.102 -43.977  25.402  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -16.611 -42.364  27.465  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604     -13.609 -45.399  30.875  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604     -13.719 -44.443  31.850  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604     -11.778 -46.487  29.145  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604     -10.534 -46.496  28.504  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -16.472 -43.437  24.554  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -17.506 -42.303  24.386  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -17.806 -41.970  22.957  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -18.894 -40.947  22.763  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -20.125 -41.205  23.525  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -19.799 -41.542  24.914  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -18.834 -42.687  25.015  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -21.312 -40.423  23.193  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604     -21.339 -40.037  21.720  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604     -21.758 -40.961  20.744  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604     -21.778 -40.604  19.389  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604     -21.385 -39.319  19.006  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604     -20.962 -38.392  19.980  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604     -20.944 -38.747  21.328  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -9.329      3.443     10.269
+REMARK INTER + INTRA:         -13.110
+REMARK INTER:                 -12.338
+REMARK INTRA:                  -0.772
+REMARK UNBOUND:                -0.509
+REMARK  Name = C:\Users\Nan\ligand.pdb
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  O25_25
+REMARK    2  A    between atoms: C2_2  and  O27_27
+REMARK    3  A    between atoms: C8_8  and  C10_10
+REMARK    4  A    between atoms: C10_10  and  C11_11
+REMARK    5  A    between atoms: N14_14  and  C17_17
+REMARK    6  A    between atoms: C17_17  and  C18_18
+REMARK    7  A    between atoms: O25_25  and  C26_26
+REMARK    8  A    between atoms: O27_27  and  C28_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  E20 A 604     -11.551 -44.946  30.777  0.00  0.00    +0.000 A 
+ATOM      2  C2  E20 A 604     -12.644 -45.791  30.785  0.00  0.00    +0.000 A 
+ATOM      3  C3  E20 A 604     -13.540 -45.797  29.716  0.00  0.00    +0.000 A 
+ATOM      4  C4  E20 A 604     -13.331 -44.934  28.626  0.00  0.00    +0.000 A 
+ATOM      5  C5  E20 A 604     -12.251 -44.078  28.612  0.00  0.00    +0.000 A 
+ATOM      6  C6  E20 A 604     -11.345 -44.082  29.699  0.00  0.00    +0.000 A 
+ATOM      7  C7  E20 A 604     -12.238 -43.271  27.361  0.00  0.00    +0.000 C 
+ATOM      8  C8  E20 A 604     -13.446 -43.660  26.528  0.00  0.00    +0.000 C 
+ATOM      9  C9  E20 A 604     -14.146 -44.741  27.355  0.00  0.00    +0.000 C 
+ATOM     24  O24 E20 A 604     -11.362 -42.435  27.051  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1  25
+ATOM     25  O25 E20 A 604     -10.682 -44.966  31.845  0.00  0.00    +0.000 OA
+ATOM     26  C26 E20 A 604      -9.766 -43.968  32.051  0.00  0.00    +0.000 C 
+ENDBRANCH   1  25
+BRANCH   2  27
+ATOM     27  O27 E20 A 604     -12.838 -46.663  31.861  0.00  0.00    +0.000 OA
+ATOM     28  C28 E20 A 604     -14.139 -46.862  32.338  0.00  0.00    +0.000 C 
+ENDBRANCH   2  27
+BRANCH   8  10
+ATOM     10  C10 E20 A 604     -14.333 -42.474  26.148  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  C11 E20 A 604     -15.756 -42.904  25.733  0.00  0.00    +0.000 C 
+ATOM     12  C12 E20 A 604     -16.824 -42.432  26.670  0.00  0.00    +0.000 C 
+ATOM     13  C13 E20 A 604     -18.230 -42.739  26.229  0.00  0.00    +0.000 C 
+ATOM     14  N14 E20 A 604     -18.534 -42.372  24.837  0.00  0.00    +0.000 NA
+ATOM     15  C15 E20 A 604     -17.465 -42.834  23.948  0.00  0.00    +0.000 C 
+ATOM     16  C16 E20 A 604     -16.113 -42.338  24.370  0.00  0.00    +0.000 C 
+BRANCH  14  17
+ATOM     17  C17 E20 A 604     -19.932 -42.386  24.415  0.00  0.00    +0.000 C 
+BRANCH  17  18
+ATOM     18  C18 E20 A 604     -20.142 -41.588  23.135  0.00  0.00    +0.000 A 
+ATOM     19  C19 E20 A 604     -20.361 -42.243  21.909  0.00  0.00    +0.000 A 
+ATOM     20  C20 E20 A 604     -20.551 -41.506  20.733  0.00  0.00    +0.000 A 
+ATOM     21  C21 E20 A 604     -20.527 -40.110  20.780  0.00  0.00    +0.000 A 
+ATOM     22  C22 E20 A 604     -20.304 -39.450  22.005  0.00  0.00    +0.000 A 
+ATOM     23  C23 E20 A 604     -20.118 -40.183  23.176  0.00  0.00    +0.000 A 
+ENDBRANCH  17  18
+ENDBRANCH  14  17
+ENDBRANCH  10  11
+ENDBRANCH   8  10
+TORSDOF 6
+ENDMDL
